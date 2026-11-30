@@ -53,6 +53,8 @@ add_executable(tests
         tests/test_hamming.cpp
         tests/test_repetition.cpp
         tests/test_sample.cpp
+        tests/test_codes.cpp
+        tests/test_transmit.cpp
 )
 target_link_libraries(tests PRIVATE core doctest::doctest_with_main)
 add_test(NAME tests COMMAND tests)
