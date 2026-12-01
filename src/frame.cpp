@@ -1,7 +1,5 @@
 #include "frame.hpp"
 
-#include <stdexcept>
-
 std::vector<bool> buildFrame(const std::vector<bool>& a, const std::vector<bool>& b) {
     auto result = a;
     result.insert( result.end(), b.begin(), b.end() );
